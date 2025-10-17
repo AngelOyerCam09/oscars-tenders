@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/oscars-tenders/static/css/main.fe56b086.css",
+    "main.js": "/oscars-tenders/static/js/main.30536d8c.js",
+    "index.html": "/oscars-tenders/index.html",
+    "main.fe56b086.css.map": "/oscars-tenders/static/css/main.fe56b086.css.map",
+    "main.30536d8c.js.map": "/oscars-tenders/static/js/main.30536d8c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fe56b086.css",
+    "static/js/main.30536d8c.js"
+  ]
+}
